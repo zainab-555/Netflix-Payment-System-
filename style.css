@@ -1,0 +1,93 @@
+
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#111;color:#fff}
+.top{padding:20px}
+.logo{color:#e50914;font-size:34px;font-weight:bold}
+.card{max-width:800px;margin:20px auto;background:#222;padding:30px;border-radius:12px}
+.step{display:none}
+.step.active{display:block}
+.plans{display:flex;gap:16px;flex-wrap:wrap}
+.plan{flex:1;min-width:160px;border:2px solid #555;padding:20px;border-radius:10px;cursor:pointer;text-align:center}
+.plan.selected{border-color:#e50914;background:#331111}
+button{margin-top:20px;padding:12px 20px;border:none;border-radius:6px;background:#e50914;color:#fff;cursor:pointer}
+input{display:block;width:100%;padding:10px;margin:10px 0;border-radius:6px;border:1px solid #555;background:#333;color:#fff}
+.loader{width:60px;height:60px;border:6px solid #666;border-top:6px solid #e50914;border-radius:50%;animation:spin 1s linear infinite;margin:20px auto}
+@keyframes spin{to{transform:rotate(360deg)}}
+body {
+    background-color: #141414; /* Dark Netflix background */
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.logo {
+    color: #E50914; /* Netflix Red */
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.card {
+    background-color: #1F1F1F;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 900px;
+    margin: 40px auto;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.plan {
+    background: #2D2D2D;
+    border: 2px solid #444;
+    color: white;
+    transition: 0.3s;
+}
+
+.plan:hover {
+    border-color: #E50914;
+    transform: translateY(-5px);
+}
+
+.plan.selected {
+    background: #E50914;
+    border-color: #E50914;
+    color: white;
+}
+
+button {
+    background: #E50914;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #B20710;
+}
+
+input {
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+    padding: 12px;
+    border-radius: 6px;
+    width: 100%;
+}
+
+.loader {
+    width: 60px;
+    height: 60px;
+    border: 6px solid #444;
+    border-top: 6px solid #E50914;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

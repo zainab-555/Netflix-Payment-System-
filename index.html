@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Netflix Style Subscription Flow</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo">NETFLIX</div>
+</header>
+
+<div class="card">
+  <section class="step active" id="step1">
+    <h2>Choose Your Plan</h2>
+    <div class="plans">
+      <div class="plan selected" data-name="Standard" data-price="499">
+        <h3>Standard</h3><p>₹499 / month</p>
+      </div>
+      <div class="plan" data-name="Basic" data-price="199">
+        <h3>Basic</h3><p>₹199 / month</p>
+      </div>
+      <div class="plan" data-name="Mobile" data-price="149">
+        <h3>Mobile</h3><p>₹149 / month</p>
+      </div>
+    </div>
+    <button id="next1">Next</button>
+  </section>
+
+  <section class="step" id="step2">
+    <h2>Review Order</h2>
+    <p id="review"></p>
+    <button id="next2">Proceed to Payment</button>
+  </section>
+
+  <section class="step" id="step3">
+    <h2>Payment</h2>
+    <input placeholder="Card Holder"><br>
+    <input placeholder="Card Number"><br>
+    <input placeholder="MM/YY"><br>
+    <input placeholder="CVV"><br>
+    <button id="pay">Pay</button>
+  </section>
+
+  <section class="step" id="step4">
+    <h2>Processing...</h2>
+    <div class="loader"></div>
+    <p>Please wait</p>
+  </section>
+
+  <section class="step" id="step5">
+    <h2>Payment Successful ✅</h2>
+    <p id="success"></p>
+  </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
